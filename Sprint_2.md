@@ -19,17 +19,11 @@
 ## Verb/noun analyse
 |Mulige Klasser|Mulige metoder|
 |---|---|
-|Bygning|   |
-|Sensor|   |
-|Aktuaktor|   |
-|System|   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+|Bygning|Tilføj|
+|Sensor|Fjern|
+|Aktuaktor|Sæt|
+|System|Hent|
+|   |Liste|
+
 
 
