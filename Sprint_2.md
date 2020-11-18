@@ -17,6 +17,19 @@
 |F12|Liste over sensorer|Det skal være muligt at se en liste af sensorer associeret med en given bygning|
 
 ## Verb/noun analyse
-
+|Mulige Klasser|Mulige metoder|
+|---|---|
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 
