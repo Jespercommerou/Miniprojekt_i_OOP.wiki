@@ -13,3 +13,4 @@ Kravspecifikation:
 |F09|Liste over aktuaktor|Det skal være muligt at hente en liste over aktuatorer associeret med en given bygning.|
 |F10|Fjernelse af aktuaktor|Det skal være muligt at fjerne en sensor hvis der ikke længere er brug for den.|
 |F11|Hentning af sensor værdi|Hentning af sensor værdi for at kunne læse sensore|
+|F12|Liste over sensorer|Det skal være muligt at se en liste af sensorer associeret med en given bygning|
