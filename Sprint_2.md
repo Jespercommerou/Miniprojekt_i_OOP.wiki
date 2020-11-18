@@ -19,10 +19,10 @@
 ## Verb/noun analyse
 |Mulige Klasser|Mulige metoder|
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+|Bygning|   |
+|Sensor|   |
+|Aktuaktor|   |
+|System|   |
 |   |   |
 |   |   |
 |   |   |
