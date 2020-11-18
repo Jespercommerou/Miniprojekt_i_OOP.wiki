@@ -26,4 +26,4 @@
 |   |Liste|
 
 ## CRC Kort
-![CRC Card](https://i.imgur.com/EBMArew.png)
+![CRC Card](https://i.imgur.com/AFUOIhD.png)
