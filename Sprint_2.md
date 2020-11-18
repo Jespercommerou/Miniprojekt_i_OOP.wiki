@@ -27,3 +27,6 @@ Sprint 2
 
 ## CRC Kort
 ![CRC Card](https://i.imgur.com/AFUOIhD.png)
+
+
+![](https://www.linkpicture.com/q/KlassediagramXML.png)
