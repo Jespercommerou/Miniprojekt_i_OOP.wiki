@@ -1,4 +1,4 @@
-![](https://ibb.co/9Gs5CVb)# Sprint 2
+Sprint 2
 
 ## Kravspecifikation(udvidet):
 |Krav ID|Navn|Beskrivelse   |
