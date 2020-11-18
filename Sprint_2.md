@@ -11,5 +11,5 @@ Kravspecifikation:
 |F07|Hent aktuaktorværdi|Det skal være muligt at udlæse setpunktsværdien for en given aktuator.|
 |F08|Liste over bygninger|Det skal være muligt at hente en liste over bygninger der er tilføjet til systemet|
 |F09|Liste over aktuaktor|Det skal være muligt at hente en liste over aktuatorer associeret med en given bygning.|
-|   |   |   |
-|   |   |   |
+|F10|Fjernelse af aktuaktor|Det skal være muligt at fjerne en sensor hvis der ikke længere er brug for den.|
+|F11|Hentning af sensor værdi|Hentning af sensor værdi for at kunne læse sensore|
